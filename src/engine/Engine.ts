@@ -30,8 +30,8 @@ export class Engine {
   constructor(config: EngineConfig) {
     // Scene setup
     this.scene = new THREE.Scene();
-    this.scene.background = new THREE.Color(0x87ceeb);
-    this.scene.fog = new THREE.Fog(0x87ceeb, 20, 80);
+    this.scene.background = new THREE.Color(0x4169e1); // Royal blue sky
+    this.scene.fog = new THREE.Fog(0x4169e1, 20, 80);
 
     // Camera setup
     this.camera = new THREE.PerspectiveCamera(
